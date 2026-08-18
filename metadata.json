@@ -1,0 +1,6 @@
+{
+  "name": "Broast Al Safa",
+  "description": "Crispy broasted chicken, juicy burgers and delicious fast food restaurant in Al Khobar, Saudi Arabia with WhatsApp ordering and CMS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
